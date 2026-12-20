@@ -2,6 +2,10 @@
 
 Several mobile robots crossing a floor at the same time in Isaac Sim (RTX), each on its own A* path to its own goal, slowing down to let a neighbour pass.
 
+![Five mobile robots crossing a warehouse floor](docs/fleet_mixed.gif)
+
+Robot renders in Isaac RTX. Poses are set directly along the planned paths: no Nav2, no learned policy, no wheel physics.
+
 ## Status (read this first)
 
 - **Scripted, not Nav2, not a learned policy.** Paths come from a simple A* planner on a 0.1 m grid over known obstacles. There is no mapping, no localisation, no costmap.
